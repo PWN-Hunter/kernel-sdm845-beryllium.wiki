@@ -14,7 +14,7 @@
 * `./menuconfig.sh`
 ##### build.sh (Makes ../out and leaves it there for faster compile next time)
 * `./build.sh`
-#### Updating and upgrading source
+#### Updating and upgrading source (For vanilla source, by this i mean if you havent made local changes for it)
 * Fetch the commits
 * `git fetch`
 * Merge commits
