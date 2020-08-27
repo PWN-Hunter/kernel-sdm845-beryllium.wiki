@@ -10,5 +10,7 @@
 `cd kernel-sdm845-beryllium`
 * Building and modifying config it comes with
 * For a note scripts use skull_defconfig by default, you can changes these in *.sh files
-`./menuconfig.sh (This makes dir in ../out_menu and auto deletes when done)`
-`./build.sh (Makes ../out and leaves it there for faster compile next time)`
+* Menuconfig (This makes dir in ../out_menu and auto deletes when done)
+`./menuconfig.sh`
+* build.sh (Makes ../out and leaves it there for faster compile next time)
+`./build.sh`
